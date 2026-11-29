@@ -41,7 +41,9 @@
      To make a gallery open on your strongest frames instead, add the word "pick" to those frames:
          <div class="frame pick">
      Picks are shuffled among themselves and always sit at the front; everything else follows.
-     A gallery with no picks behaves exactly as before (fully random). -->
+     A gallery with no picks behaves exactly as before (fully random).
+     NEW PHOTOS: add data-added="YYYY-MM-DD" to a frame (<div class="frame" data-added="2026-11-24">).
+     For 45 days it is pinned to the front of its gallery with a NEW badge, then it joins the random mix. -->
 <section>
 <div class="wrap" style="max-width: 760px;">
 <span class="eyebrow">Galleries</span>
@@ -49,6 +51,16 @@
 <p style="font-size: 1.05rem;">Eighteen rolls and one left empty on purpose, told in five Acts — black to red to green and gold, through the human, to yellow and back to soil. Captions carry the real shot data — aperture, shutter, ISO, location — so each frame tells you how it was made.</p>
 </div>
 </section>
+<div class="wrap" style="max-width: 760px;">
+<nav class="gallery-jump" id="gallery-index" aria-label="Jump to a gallery">
+<p class="gj-title">Jump straight to a gallery</p>
+<div class="gj-act" style="--accent:#C9C2B8;"><a class="gj-act-name" href="#act-1"><span>Act 1</span> The Black</a><ul><li><a href="#all-that-is"><b>00</b> Ensō</a></li><li><a href="#skies"><b>01</b> Skies Above</a></li></ul></div>
+<div class="gj-act" style="--accent:#E5533C;"><a class="gj-act-name" href="#act-2"><span>Act 2</span> The Red</a><ul><li><a href="#mountains"><b>02</b> Mountains</a></li><li><a href="#rivers"><b>03</b> Rivers</a></li><li><a href="#waterfalls"><b>04</b> Waterfalls</a></li><li><a href="#coastlines"><b>05</b> Coastlines</a></li></ul></div>
+<div class="gj-act" style="--accent:#9BCB6A;"><a class="gj-act-name" href="#act-3"><span>Act 3</span> The Green &amp; The Gold</a><ul><li><a href="#forests"><b>06</b> Green &amp; Gold</a></li><li><a href="#wildflowers"><b>07</b> Wildflowers</a></li><li><a href="#creatures"><b>08</b> Creatures</a></li></ul></div>
+<div class="gj-act" style="--accent:#C77DFF;"><a class="gj-act-name" href="#act-4"><span>Act 4</span> The Rainbow</a><ul><li><a href="#portraits"><b>09</b> Portraits</a></li><li><a href="#streets"><b>10</b> Streets</a></li><li><a href="#story"><b>11</b> Visual Storytelling</a></li><li><a href="#in-the-zone"><b>12</b> In The Zone</a></li><li><a href="#tathata"><b>13</b> Tathata</a></li></ul></div>
+<div class="gj-act" style="--accent:#FFC72C;"><a class="gj-act-name" href="#act-5"><span>Act 5</span> The Yellow &amp; The Light</a><ul><li><a href="#golden-hour"><b>14</b> Golden Hour</a></li><li><a href="#night"><b>15</b> Night</a></li><li><a href="#fungi"><b>16</b> Fungi</a></li><li><a href="#ma"><b>17</b> Mu</a></li><li><a href="#wabi-sabi"><b>18</b> Wabi-Sabi</a></li></ul></div>
+</nav>
+</div>
 <div class="wrap"><div class="divider"></div></div>
 <!-- ALL THAT IS -->
 <div class="wrap"><div class="divider"></div></div>
@@ -572,7 +584,7 @@
 <div class="frame-photo"><img alt="Two Rainbow Bee-eaters at a bare branch, one perched and one coming in to land with its wings fanned wide, orange underwings and blue tail on full display" src="photos/creatures-27-rainbow-bee-eaters-landing.jpg" style="width:100%; height:100%; object-fit:cover;" loading="lazy"/></div>
 <div class="frame-caption"><span class="exif-auto">…</span><span class="loc">Lake Gwelup, WA</span><span class="note">A Rainbow Bee-eater drops in to land beside another bee-eater, wings and tail fanned wide to brake, with the full orange, green and blue of its plumage on show.</span></div>
 </div>
-<div class="frame">
+<div class="frame" data-added="2026-11-24">
 <div class="frame-photo"><img alt="A pair of Rainbow Bee-eaters on a wire fence: the female perches fluffed up and looking away while the male flutters in beside her, wings and tail fanned in orange and blue, a bee held in his beak" src="photos/creatures-28-PB030576.08.05.jpg" style="width:100%; height:100%; object-fit:cover;" loading="lazy"/></div>
 <div class="frame-caption"><span class="exif-auto">…</span><span class="loc">Lake Gwelup, WA</span><span class="note">A mating pair of Rainbow Bee-eaters at Lake Gwelup. He flutters in with a bee in his beak, a courtship gift for her. She sits fluffed up on the wire, apparently unimpressed, but the offering is a big part of how the pair bond is made.</span></div>
 </div>
@@ -1442,11 +1454,11 @@
 <div class="frame-photo"><img alt="A weatherboard boathouse at the end of a jetty under a deep blue night sky, its glowing yellow door and windows mirrored in perfectly still water" src="photos/night-11-PA160442.01.jpg" style="width:100%; height:100%; object-fit:cover;" loading="lazy"/></div>
 <div class="frame-caption"><span class="exif-auto">…</span><span class="loc">Perth</span></div>
 </div>
-<div class="frame">
+<div class="frame" data-added="2026-11-19">
 <div class="frame-photo"><img alt="A long, empty colonnade of sandstone arches at the University of Western Australia at night, lit by a few bare globes, the wet paving leading away to a glowing doorway at the far end. Nobody in sight" src="photos/night-13-PA311584.15.04.jpg" style="width:100%; height:100%; object-fit:cover;" loading="lazy"/></div>
 <div class="frame-caption"><span class="exif-auto">…</span><span class="loc">UWA, Crawley, Perth</span><span class="note">The hallowed halls of UWA on All Hallows’ Eve. The night was still and deathly quiet. Nobody to be seen. Not even a ghost! Education still exists even if there is no light to shine on it.</span></div>
 </div>
-<div class="frame">
+<div class="frame" data-added="2026-11-19">
 <div class="frame-photo"><img alt="A deep, dark arcade of repeating stone arches at the University of Western Australia on Halloween night, with a single lantern glowing on the wall and the corridor falling away into shadow" src="photos/night-12-PA311556.15.04.jpg" style="width:100%; height:100%; object-fit:cover;" loading="lazy"/></div>
 <div class="frame-caption"><span class="exif-auto">…</span><span class="loc">UWA, Crawley, Perth</span><span class="note">UWA, Halloween night. Evidence and reality, hidden in shadow. If my shadow doth offend thee, think not of what is lost, but of what is not yet found.</span></div>
 </div>
@@ -1617,6 +1629,8 @@
 </div>
 </footer>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/exif-js/2.3.0/exif.min.js"></script>
+<script defer src="new-first.js"></script>
 <script defer src="script.js"></script>
+<script defer src="gallery-nav.js"></script>
 </body>
 </html>
